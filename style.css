@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  font-family: "Orbitron", sans-serif;
+  color: #00fff7;
+}
+
+body {
+  background-image: url("img.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+body::before,
+body::after {
+  position: fixed;
+  top: 0;
+  width: 15px;
+  height: 100vh;
+  box-shadow: 0 0 20px #00fff7, 0 0 40px #00fff7;
+  animation: neonPulse 3s ease-in-out infinite alternate;
+  z-index: 0;
+}
+body::before {
+  left: 0;
+}
+body::after {
+  right: 0;
+}
+
+@keyframes neonPulse {
+  0% {
+    opacity: 0.6;
+    box-shadow: 0 0 10px #00fff7, 0 0 20px #00fff7;
+  }
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 30px #00fff7, 0 0 60px #00fff7;
+  }
+}
+
+.container {
+  width: 50%;
+  height: 500px;
+  margin: 95px auto;
+  background: rgba(10, 10, 30, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 0 20px #00fff7, 0 0 40px #00fff7, inset 0 0 30px #00fff7;
+  position: relative;
+  z-index: 1;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+#timer {
+  position: relative;
+  left: auto;
+  top: auto;
+  width: auto;
+  font-size: 80px;
+  color: #00fff7;
+  text-shadow: 0 0 5px #00fff7, 0 0 10px #00fff7, 0 0 20px #00fff7;
+  margin-bottom: 40px;
+  user-select: none;
+  transition: transform 0.3s ease;
+}
+
+#timer:hover {
+  transform: scale(1.1);
+}
+
+button {
+  background: transparent;
+  border: 2px solid #00fff7;
+  font-size: 20px;
+  padding: 10px 25px;
+  border-radius: 30px;
+  margin: 20px 15px;
+  color: #00fff7;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 0 10px #00fff7, 0 0 20px #00fff7 inset;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+#stop {
+  margin-left: 30px;
+}
+
+button:hover {
+  background-color: #00fff7;
+  color: #0f0f1d;
+  box-shadow: 0 0 30px #00fff7, 0 0 60px #00fff7 inset;
+  transform: scale(1.05);
+  font-weight: 700;
+}
+
+
+@media (max-width: 900px) {
+  .container {
+    width: 90%;
+    height: auto;
+    padding: 20px 15px;
+    margin: 40px auto;
+  }
+
+  #timer {
+    font-size: 50px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 8px 20px;
+    margin: 10px 8px;
+  }
+}

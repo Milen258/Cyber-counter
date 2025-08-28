@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hy">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Urban Neon Timer</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" data-aos="zoom-in">
+      <div id="timer" data-aos="fade-up" data-aos-delay="200">0</div>
+
+      <div class="btn-group" data-aos="fade-up" data-aos-delay="400">
+        <button id="startUp">Ավտոմատ ավելացնել</button>
+        <button id="startDown">Ավտոմատ նվազեցնել</button>
+        <button id="stop">Կանգնեցնել</button>
+      </div>
+
+      <div class="btn-group" data-aos="fade-up" data-aos-delay="600">
+        <button id="stepUp">+1</button>
+        <button id="stepDown">-1</button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <script src="lab.js"></script>
+  </body>
+</html>
